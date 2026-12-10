@@ -1,0 +1,14 @@
+RustMutiScreen-8k
+Copyright (c) 2026 RustVibeCoder (https://github.com/RustVibeCoder)
+
+This software is provided 100% free of charge for personal, non-commercial use.
+Redistribution of unmodified official release binaries is permitted with attribution
+to RustVibeCoder and a link to https://github.com/RustVibeCoder/RustMutiScreen-8k.
+
+Commercial redistribution, rebranding, or sale of this software without prior written
+permission from RustVibeCoder is prohibited.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE.
